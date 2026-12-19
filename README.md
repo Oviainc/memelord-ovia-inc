@@ -1,3 +1,46 @@
+![Ovia Inc — the Memelord logo, from the upstream repository](logo.svg)
+
+# Ovia Inc — Memelord fork
+
+**Fork note.** This repository is a fork of [glommer/memelord](https://github.com/glommer/memelord), held in the Ovia Inc collection for the agent memory lane. Upstream credit stays with Glauber Costa (glommer) and the Memelord contributors. Licence: MIT, preserved from upstream.
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+## What this is
+
+Memelord is an in-process agentic memory system, written in TypeScript and powered by Turso. Coding agents start every session from scratch, repeat past mistakes and lose corrections between sessions. Memelord gives an agent a per-project memory that persists across sessions: a session hook injects the top memories into context, the agent retrieves relevant memories by vector search at task start, reports insights, corrections and user input as it works, flags memories that turn out wrong, and rates retrieved memories at task end so the store improves through reinforcement.
+
+## Story
+
+The agent memory question sits at the centre of managed agent operations: an agent that forgets is an agent that repeats work and repeats errors. Memelord answers the question with a small, local, inspectable design, one database per project, no hosted service in the loop. The fork entered the collection on Dec 18, 2026 as part of a five-repo set from glommer, ordered as the working reference for the OVIA agent memory lane.
+
+## What we hold it for
+
+We hold Memelord as the reference build for persistent agent memory: session injection, retrieval, correction handling and end-of-task rating are the exact behaviours a managed memory layer has to get right. The fork anchors evaluation of memory behaviour in our own agent work before any memory design is settled for client systems.
+
+## Version française — section Ovia
+
+**Note de fork.** Ce dépôt est un fork de [glommer/memelord](https://github.com/glommer/memelord), conservé dans la collection Ovia Inc pour le volet mémoire des agents. Le crédit en amont revient à Glauber Costa (glommer) et aux contributeurs de Memelord. Licence : MIT, préservée depuis le dépôt en amont.
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
+
+**Ce que c'est.** Memelord est un système de mémoire agentique intégré au processus, écrit en TypeScript et propulsé par Turso. Il donne à un agent de codage une mémoire par projet qui persiste entre les sessions : injection des souvenirs principaux au démarrage, recherche vectorielle au début de chaque tâche, signalement des découvertes et des corrections pendant le travail, et notation des souvenirs récupérés en fin de tâche, pour que la mémoire s'améliore par renforcement.
+
+**Ce pour quoi nous le conservons.** Nous conservons Memelord comme référence pour la mémoire persistante des agents : injection de session, récupération, gestion des corrections et notation de fin de tâche sont les comportements exacts qu'une couche de mémoire gérée doit réussir. Le fork sert de base dévaluation pour nos propres travaux sur les agents.
+
+## Versión en español — sección Ovia
+
+**Nota de fork.** Este repositorio es un fork de [glommer/memelord](https://github.com/glommer/memelord), conservado en la colección de Ovia Inc para el área de memoria de agentes. El crédito original corresponde a Glauber Costa (glommer) y a los colaboradores de Memelord. Licencia: MIT, preservada desde el repositorio original.
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, protegen y duran, todo gestionado de principio a fin.
+
+**Qué es.** Memelord es un sistema de memoria agéntica integrado en el proceso, escrito en TypeScript y respaldado por Turso. Ofrece a un agente de codificación una memoria por proyecto que persiste entre sesiones: inyección de los recuerdos principales al inicio, búsqueda vectorial al comenzar cada tarea, registro de hallazgos y correcciones durante el trabajo, y calificación de los recuerdos recuperados al final de la tarea, para que la memoria mejore por refuerzo.
+
+**Para qué lo conservamos.** Conservamos Memelord como referencia para la memoria persistente de agentes: la inyección de sesión, la recuperación, el manejo de correcciones y la calificación al final de la tarea son los comportamientos exactos que una capa de memoria gestionada debe acertar. El fork sirve como base de evaluación para nuestro propio trabajo con agentes.
+
+---
+
+The upstream README follows, unchanged.
 <p align="center">
   <img src="logo.svg" width="200" alt="memelord logo">
 </p>
